@@ -1,0 +1,15 @@
+LOCAL_PATH := $(call my-dir)
+
+include $(CLEAR_VARS)
+
+LOCAL_MODULE := libzip
+LOCAL_CATEGORY_PATH := libs
+LOCAL_DESCRIPTION := A C library for reading, creating, and modifying zip archives.
+LOCAL_ARCHIVE_VERSION := 1.11.4
+LOCAL_ARCHIVE := $(LOCAL_MODULE)-$(LOCAL_ARCHIVE_VERSION).tar.gz
+LOCAL_ARCHIVE_SUBDIR := $(LOCAL_MODULE)-$(LOCAL_ARCHIVE_VERSION)
+LOCAL_EXPORT_LDLIBS := -lzip
+
+LOCAL_EXPORT_C_INCLUDES := $(TARGET_OUT_STAGING)/usr/include
+
+include $(BUILD_CMAKE)
